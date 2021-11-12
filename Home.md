@@ -21,7 +21,7 @@ DDoSCH is a platform used to share DDoS fingerprints. The system is composed of 
 
 ![DDoS Clearing House pipeline](images/overview.png)
 
-- [Dissector](DDDoS-Dissector):  responsible for summarizing the DDoS traffic and generate the proper fingerprint.
+- [Dissector](DDoS-Dissector):  responsible for summarizing the DDoS traffic and generate the proper fingerprint.
 - [DDoSDB](DDoSDB):  this is the backend database and graphical interface used to share the fingerprints.
 - [Converters](https://github.com/ddos-clearing-house/converters):  translate fingerprints to mitigation rules.
 
