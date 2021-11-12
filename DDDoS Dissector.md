@@ -78,8 +78,6 @@ We do provide some pcap samples. Check the directory *pcap_samples*. Note, you c
 4. Check the generated fingerprint (json file). 
 
 ```json
-<snip>
-
 {
   "attack_vector": [
     {
@@ -134,7 +132,6 @@ We do provide some pcap samples. Check the directory *pcap_samples*. Note, you c
     "SINGLE_VECTOR_ATTACK"
   ]
 }
-<snip>
 ```
 
 
