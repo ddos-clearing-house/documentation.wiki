@@ -16,3 +16,9 @@
 
 # DDoSDB
 Explanation of the setup etc.
+
+## Direct setup
+![DDoS Clearing House setup](images/setup.png)
+
+## Setup with local ddosdb instances
+![DDoS Clearing House tiered setup](images/tiered-setup.png)
