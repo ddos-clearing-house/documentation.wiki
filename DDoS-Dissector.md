@@ -18,13 +18,13 @@
 
 ## DDoS DISSECTOR - Overview
 
-DDoS_Dissector is responsible for summarizing DDoS attack traffic from stored traffic (pcap/flows). The key point is to build a heuristic/algorithm that can find similarities in the analyzed network traffic. 
+DDoS Dissector is responsible for summarizing DDoS attack traffic from stored trafficcaptures (pcap/flows). The Dissector extracts key characteristics of the attack, such as the type of DDoS attack, targeted ports, protocols, etc.
 
-In order to improve software efficiency, we are working on software components that can parse specific DDoS attacks, such as amplification and TCP Syn flood attacks. 
+The Dissector describes the generic properties of a DDoS attack, as well as details of a number of specific DDoS attacks, like amplification attacks and TCP SYN floods.
 
 ## Docker container
 
-You can run DDoS_Dissector in a docker container. This way, you do not have to install
+The easier way to run the DDoS Dissector is in a docker container. This way, you do not have to install
 dependencies yourself and can start analyzing traffic captures right away.
 The only requirement is to have [Docker](https://docs.docker.com/get-docker/) installed and running.
 
