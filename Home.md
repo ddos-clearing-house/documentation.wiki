@@ -28,9 +28,9 @@ The DDoS Clearing House is a platform used to share DDoS fingerprints. The syste
 
 The DDoS Clearing House consists of three core components: the Dissector, DDoS-DB, and Converters. 
 
-* [**The Dissector**]((DDoS-Dissector)) analyses collected DDoS traffic captures and generates a fingerprint that summarize the attack's key characteristics, such as protocol types, packet lengths, and source IP addresses. Coalition members run the Dissector in their networks and process their own network traffic internally.
+* [**The Dissector**](DDoS-Dissector) analyses collected DDoS traffic captures and generates a fingerprint that summarize the attack's key characteristics, such as protocol types, packet lengths, and source IP addresses. Coalition members run the Dissector in their networks and process their own network traffic internally.
 
-* [**DDoSDB**]((DDoSDB)) is a logically centralised interactive database that stores and shares DDoS fingerprints from Dissectors operated by the members of an anti-DDoS coalition. DDoS-DB is a shared facility among coalition partners.
+* [**DDoSDB**](DDoSDB) is a logically centralised interactive database that stores and shares DDoS fingerprints from Dissectors operated by the members of an anti-DDoS coalition. DDoS-DB is a shared facility among coalition partners.
 
 * A [**Converter**](converters) receives fingerprints from DDoS-DB and enables members to ward off the attack described in a fingerprint targeted at them. A Converter transforms DDoS fingerprints into mitigation rules. Since fingerprints only contain the metadata of the attacks and not actual attack traffic, coalition partners don’t run the risk of unintentionally sharing privacy or commercially sensitive network traffic information with others.
 
