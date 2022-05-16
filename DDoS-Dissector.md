@@ -1,14 +1,4 @@
-<div style="text-align: center; vertical-align: center">
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://github.com/ddos-clearing-house/ddos_dissector/blob/main/media/logo-CONCORDIA.png" style="width: 30%; padding-right: 3%" alt="Concordia logo">
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://github.com/ddos-clearing-house/ddos_dissector/blob/main/media/header.png" style="width: 25%; padding-right: 3%" alt="DDoS Clearing House logo">
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://github.com/ddos-clearing-house/ddos_dissector/blob/main/media/nomoreddos.svg#gh-light-mode-only" style="width: 30%; padding-right: 3%" alt="NoMoreDDoS logo">
-<img src="https://github.com/ddos-clearing-house/ddos_dissector/blob/main/media/nomoreddos-light.png#gh-dark-mode-only" style="width: 30%; padding-right: 3%" alt="NoMoreDDoS logo">
-</div>
-
-<br/>
 
 <div style="content-align: center;">
 
@@ -19,7 +9,7 @@
 ![Last commit](https://img.shields.io/github/last-commit/ddos-clearing-house/ddos_dissector)
 </div>
 
-## DDoS Dissector
+## [DDoS Dissector](https://github.com/ddos-clearing-house/ddos_dissector)
 
 The Dissector summarizes DDoS attack traffic from stored traffic captures (pcap/flows). The resulting summary is in the
 form of a DDoS Fingerprint; a JSON file in which the attack's characteristics are described.
